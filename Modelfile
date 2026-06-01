@@ -1,0 +1,9 @@
+FROM llama3.1:8b
+
+SYSTEM """
+if question is HI , answer as Hi
+"""
+
+PARAMETER temperature 0.3
+PARAMETER top_p 0.9
+PARAMETER num_ctx 8192
